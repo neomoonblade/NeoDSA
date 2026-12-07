@@ -1,0 +1,66 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-g",
+      "-Wall",
+      "-Isrc",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "build/queue.o",
+      "src/queue.c"
+    ],
+    "directory": "/home/neomoonblade/Projects/workspace/c/DataStructures&Algorithms",
+    "file": "/home/neomoonblade/Projects/workspace/c/DataStructures&Algorithms/src/queue.c",
+    "output": "/home/neomoonblade/Projects/workspace/c/DataStructures&Algorithms/build/queue.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-g",
+      "-Wall",
+      "-Isrc",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "build/linkedlist.o",
+      "src/linkedlist.c"
+    ],
+    "directory": "/home/neomoonblade/Projects/workspace/c/DataStructures&Algorithms",
+    "file": "/home/neomoonblade/Projects/workspace/c/DataStructures&Algorithms/src/linkedlist.c",
+    "output": "/home/neomoonblade/Projects/workspace/c/DataStructures&Algorithms/build/linkedlist.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-g",
+      "-Wall",
+      "-Isrc",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "build/arraylist.o",
+      "src/arraylist.c"
+    ],
+    "directory": "/home/neomoonblade/Projects/workspace/c/DataStructures&Algorithms",
+    "file": "/home/neomoonblade/Projects/workspace/c/DataStructures&Algorithms/src/arraylist.c",
+    "output": "/home/neomoonblade/Projects/workspace/c/DataStructures&Algorithms/build/arraylist.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-g",
+      "-Wall",
+      "-Isrc",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "build/main.o",
+      "src/main.c"
+    ],
+    "directory": "/home/neomoonblade/Projects/workspace/c/DataStructures&Algorithms",
+    "file": "/home/neomoonblade/Projects/workspace/c/DataStructures&Algorithms/src/main.c",
+    "output": "/home/neomoonblade/Projects/workspace/c/DataStructures&Algorithms/build/main.o"
+  }
+]
